@@ -1,7 +1,7 @@
 [build-system]
 requires = [
-    "setuptools>=82.0.1",
-    "wheel>=0.47.0",
+    "setuptools>=84.0.0",
+    "wheel>=0.48.0",
 ]
 build-backend = "setuptools.build_meta"
 
@@ -14,13 +14,13 @@ authors = [
     { name = "Helmut Konrad Schewe", email = "helmutus@outlook.com" },
 ]
 dependencies = [
-    "iamraw>=4.91.7,<5.0.0",
-    "utilo>=2.109.0,<3.0.0",
+    "iamraw>=4.94.1,<5.0.0",
+    "utilo>=2.110.0,<3.0.0",
     "configos>=1.0.4,<2.0.0",
     "geostrat>=1.5.1,<2.0.0",
     "konradus>=1.0.1,<2.0.0",
     "elementae>=1.0.1,<2.0.0",
-    "germania>=1.32.0,<2.0.0",
+    "germania>=1.32.2,<2.0.0",
 ]
 keywords = []
 classifiers = [
@@ -39,14 +39,14 @@ content-type = "text/markdown"
 
 [project.optional-dependencies]
 dev = [
-    "gennex>=1.0.3,<2.0.0",
+    "gennex>=1.1.0,<2.0.0",
     "groupmes>=1.1.0,<2.0.0",
-    "hoverpower==1.5.1",
+    "hoverpower==1.6.0",
     "mundare>=1.0.2,<2.0.0",
     "pagenumber>=1.0.0,<2.0.0",
     "rawmaker==2.40.5",
     "resinf>=1.0.4,<2.0.0",
-    "utilotest==1.0.4",
+    "utilotest==1.0.5",
 ]
 
 [project.urls]
